@@ -1,6 +1,79 @@
----
-hidden: true
----
-
 # (12/03/2026) Meeting Minutes
 
+## Attendees:&#x20;
+
+| Name                     | Attendance | Role       | Voting Seat (Y/N) | Term            |
+| ------------------------ | ---------- | ---------- | ----------------- | --------------- |
+| Sebastian Pabon          | Yes        | Chair      | Y                 | October 2025    |
+| Kambale Mechack Elie     | Yes        | Vice Chair | Y                 | April 2026 (2y) |
+| Terence ‘Tex’ McCutcheon | Yes        | Secretary  | N                 | N/A             |
+| Bernard Sibanda          | Yes        | Member     | Y                 | October 2025    |
+| Reshma Mohan             | No         | Member     | Y                 | October 2025    |
+| Pawel Jakubas            | No         | Member     | Y                 | April 2026 (2y) |
+| Olivier Mwatsimulamo     | No         | Member     | Y                 | April 2026 (2y) |
+| Bora Oben                | Yes        | Member     | Y                 | April 2026 (2y) |
+
+Community/Other Attendees
+
+* Harun Mwangi
+
+
+
+**Recording:** [Open Source Committee (Intersect) - 2026/12/03 - Recording](https://drive.google.com/file/d/1RMSgFaM2AJMriC5wuPDGtjLaehglIYvW/view?usp=sharing)
+
+**Transcript:** [Open Source Committee (Intersect) - 2026/12/03 - Transcript](https://docs.google.com/document/d/1igU5Qr6XWb9fSJ2HMGWplIUUpnHHDb6P9eb-R7tvmJ0/edit?usp=sharing)
+
+**Chat Transcript:** [Open Source Committee Meeting – 2026/12/03 – Chat Transcript](https://drive.google.com/file/d/1ZM0BoYpe0XtmzVbGXyUsGq33I1APcr2g/view?usp=sharing)
+
+## Intros
+
+**Bora:** TBD\
+**Bernard:** OSC - voting member\
+**Kambale:** OSC Vice chair\
+**Olivier:** Goma Hub Member, Milestone Reviewer-Project Catalyst, MCC and OSC\
+**Pawel:** Member OSC, CF\
+**Reshma:** OSC voting member\
+**Sebastian:** OSC, Gimbalabs, contributor, Andamio co-founder.\
+**Tex:** Open Source Program Manager, Intersect Staff, Open Source Committee Secretary
+
+## Agenda 12.03.26
+
+* No formal Agenda
+* Open Forum
+
+## Decisions/Actions
+
+**Decisions -**&#x54;o be confirmed in Discord
+
+* **Reject the Cardano eUTXO tooling application:** Declined funding because the project duplicates existing Cardano escrow templates and Go SDKs, and lacks proper translation from Ethereum.
+* **Reject the CardanoInterface application:** Declined funding because comparable solutions already exist (e.g., Mesh and native scripts) and the proposal is better suited for Project Catalyst than the tooling sustainability program.
+* **Reject the Cella proposal:** Finalized rejection due to a lack of commitment regarding future maintenance.
+* **Approve formal acceptance response for Node Emulator:** Confirmed the formal email acceptance response is ready to be sent to the previously approved project.
+* **Decline further work on the MeshAI application:** Decided not to proceed with the project due to a lack of stable communication from the applicant.
+* **Reject the Canonical Ledger State proposal:** Declined funding from the tooling budget, determining the scope falls under core technical development rather than ecosystem tooling.
+* **Maintain normal committee operations:** Agreed to continue standard reporting and business as usual until the Intersect board formally approves the proposed merger with the Technical Steering Committee (TSC).
+
+**Actions**
+
+* **Terence:** Draft Report 1 for the Maintainer Retainer program.
+* **Terence:** Check the financial status of withdrawn funds for Midyear Report 7.4 and follow up on the withdrawal of funds for Milestone 3 (combined 1.3 and 1.5) and the Developer Advocate program payout.
+* **Terence:** Complete the acceptance form for Milestone 9.1 once final payouts clear.
+* **Terence:** Update the public budget reconciliation report to reflect the funds moved from the Maintainer Retainer program once final CryptoEQ and remaining payouts are settled.
+* **Bora:** Add his technical analysis as a comment on the Cardano eUTXO proposal document to document the rejection rationale.
+* **All Committee Members:** Review the three proposal response documents shared in Discord (including Interface, EUXO, and Canonical Ledger State) and fill out the final rejection rationales in the shared drive.
+
+| Topic                                      | Discussion                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        | Notes                                                                                                                                                                                                                                                                                     |
+| ------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Meeting Overview & Quorum                  | Terence opened the meeting noting there was no formal agenda and the group had not yet reached a quorum. He proposed using the time to review the dashboard and push out remaining documentation to close out year-end tasks, which Sebastian agreed to.                                                                                                                                                                                                                                          | Attendees included Terence, Bora, Sebastian, Bernard, and Haroon (who joined later).                                                                                                                                                                                                      |
+| Blockfrost Alternatives & Developer Access | Bora followed up with Bernard regarding Blockfrost spinning down and its impact on Bernard’s student projects. Bernard noted he paid $150 for Demeter because its free tier only lasts 30 days, while Koios lacks certain transaction-building features for his wallet and Nexus only offers a 7-day free tier ($75 minimum). Bernard suggested building an open-source slim alternative, while Bora argued service availability from established providers is better than building from scratch. | Bora shared a list of Blockfrost API-compatible providers and noted Blink Labs/TX Pipe offer migration credits for paying Blockfrost users. Bernard suggested Intersect negotiate an extended free tier with Demeter for new developers; Terence offered to connect Bernard with TX Pipe. |
+| Dashboard & Milestone Updates              | Terence reviewed program milestones: Milestones 1.3 and 1.5 were combined into Milestone 3 (now with delivery assurance for withdrawal) after feedback regarding the 10-report minimum. Milestones 5, 8, 9, and 10 have signed cancellation forms awaiting processing. Program 2.4 has been fully submitted, returning roughly $1 million to the treasury. Midyear report 7.4 was pushed through and withdrawn.                                                                                   | Terence noted he still needs to draft Report 1 for the maintainer retainer program and check the financial status of the withdrawn funds.                                                                                                                                                 |
+| Developer Advocate, Travel & Bug Bounty    | Terence confirmed Travel has been complete since mid-year, and a small withdrawal for the Developer Advocate program needs follow-up. For Bug Bounty, two milestones remain to be claimed, and a midyear report needs to be drafted separate from the security incident officer's report.                                                                                                                                                                                                         | Terence will check for an existing Bug Bounty docket and draft the report as soon as possible.                                                                                                                                                                                            |
+| Maintainer Retainer & CryptoEQ             | Milestones 9.0, 9.1, 3.0, and 3.1 were withdrawn. Evidence for 3.1 is being updated, while 9.1 is pending final payouts. Initial payment for CryptoEQ has been authorized, pending KYB contract steps and a kickstarter session.                                                                                                                                                                                                                                                                  | Terence reported assisting with triage/tracking of roughly 120 issues in the last three weeks. Five total milestones remain to report on across Maintainer Retainer and Bug Bounty.                                                                                                       |
+| Upcoming TSC Merger & Operations           | Bora asked if the proposed April merger with the Technical Steering Committee (TSC) alters current reporting timelines. Terence clarified that the board has not formally approved the merger yet, so operations continue as normal until an official decision is made.                                                                                                                                                                                                                           | Terence confirmed he will continue serving as secretary for the TSC and any underlying councils if the restructuring takes place.                                                                                                                                                         |
+| End-of-Year Interim Report                 | Terence shared updates on the end-of-year interim report, which hands off ongoing reporting responsibilities to Intersect. He noted he still needs to verify specific numbers and format sections into tables.                                                                                                                                                                                                                                                                                    | Link to the document was shared in Discord for committee review.                                                                                                                                                                                                                          |
+| Tooling Application: Cardano eUTXO         | The committee reviewed a tooling proposal for an escrow/bounty smart contract using a Go SDK. Bora flagged it as "AI slop" ported from Ethereum without proper Cardano translation, noting Cardano already has established escrow templates and a Go SDK. Bernard agreed, citing lack of research and long-term viability concerns.                                                                                                                                                               | The committee agreed to reject the proposal; Bora will add his technical analysis as a comment in the document.                                                                                                                                                                           |
+| Tooling Application: CardanoInterface      | Terence and Bora reviewed a lightweight application for a local-first multisig wallet. Bora pointed out that Mesh already offers this solution and native scripts can achieve this directly on Cardano. Sebastian noted it fits a Catalyst proposal rather than the tooling sustainability program.                                                                                                                                                                                               | Rejected due to existing ecosystem solutions and misalignment with program scope.                                                                                                                                                                                                         |
+| Proposal Sign-Offs & Rejections            | Terence walked through several remaining proposal documents to finalize formal responses: Cella (rejected; Sebastian noted lack of future maintenance commitment), Node Emulator (accepted; formal email response approved by Bernard), and MeshAI (declined to proceed due to lack of stable communication, which Bora and Bernard praised as proper adherence to procedure).                                                                                                                    | Three documents requiring updated rationale (including Interface and EUXO) were shared in Discord from the Open Source Committee shared drive.                                                                                                                                            |
+| Proposal Review: Canonical Ledger State    | Terence and Bora discussed a 50k Band 1 request for Canonical Ledger State meant to support Mithril snapshots. Bora noted that Mithril (Teragone team) recently went on-chain with a governance proposal and suggested checking if this scope is already covered under core development rather than ecosystem tooling funding.                                                                                                                                                                    | Updated to rejected in the tracker pending rationale; the committee agreed this falls under core tech development rather than tooling.                                                                                                                                                    |
+| Cardano Developer Portal Reference Links   | Bernard raised concerns that older projects (such as JPG Store examples from 3 years ago) on the Developer Portal have dead front-end links. Bora clarified that the portal lists deployed, secure on-chain smart contracts as valid reference implementations regardless of front-end status or Plutus version, and pointed out existing category filters (e.g., "Examples" vs. "Dapps").                                                                                                        | Bernard reviewed the filter categories and agreed with keeping secure historical smart contracts as reference material.                                                                                                                                                                   |
+| Budget Reconciliation & Treasury Sweep     | Bora asked about public reporting for funds shifted from Maintainer Retainer to the Security Officer and Bug Bounty budgets. Terence shared the live GitBook budget reconciliation page, detailing a $101,338 overspend tracked via wallet transaction hashes.                                                                                                                                                                                                                                    | Out of a \~5.75M ADA budget, \~3.5M has been spent. An upcoming treasury sweep will return \~$1M from the program and \~$650k from unrun programs.                                                                                                                                        |
