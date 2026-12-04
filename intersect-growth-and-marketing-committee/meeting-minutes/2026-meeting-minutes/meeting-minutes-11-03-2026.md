@@ -22,11 +22,11 @@ Other Guests:&#x20;
 
 
 
-**Recording:** [Growth & Marketing Committee (Intersect) - 2026/10/27 - Recording](https://drive.google.com/file/d/1EU98RJzKCXc0hTuKhMCdaZxUiLkIsD1U/view?usp=sharing)
+**Recording:** [Growth & Marketing Committee (Intersect) - 2026/11/03 - Recording](https://drive.google.com/file/d/1IUMkRRWAK2eaoaboyHOA5m24w-8s__xJ/view?usp=sharing)
 
-**Transcript:** [Growth & Marketing Committee (Intersect) - 2026/10/27 - Transcript](https://docs.google.com/document/d/1IanZqR_bqLaOBQ0wO0H5Y_wMVoXLvxwy3bdNfUvG0W4/edit?usp=sharing)
+**Transcript:** [Growth & Marketing Committee (Intersect) - 2026/11/03 - Transcript](https://docs.google.com/document/d/1IXJJSt0-ICnjcRJI0GKRJ8cECrPrkGgFE2gY-Sq8zK4/edit?usp=sharing)
 
-**Chat Transcript:** [Growth & Marketing Committee - 2026/10/27 - Chat](https://drive.google.com/file/d/15aPLsmYLu_mGwendcWvBAqCrWJ8wNdMi/view?usp=sharing)
+**Chat Transcript:** [Growth & Marketing Committee - 2026/11/03 - Chat](https://drive.google.com/file/d/1UA1BHQijEFi7IdaJF1-9SrGYEPKl5haS/view?usp=sharing)
 
 ## Intros/COI
 
