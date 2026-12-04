@@ -124,6 +124,7 @@
 
 ## Articles
 
+* [Agriculture on Cardano](articles/agriculture-on-cardano.md)
 * [From Capability to Adoption](articles/from-capability-to-adoption/README.md)
   * [Appendix: Supporting Evidence](articles/from-capability-to-adoption/appendix-supporting-evidence.md)
 * [Growing Cardano DeFi](articles/growing-cardano-defi.md)
