@@ -64,8 +64,6 @@ The buyer problems that matter for Cardano sit mostly at the authorisation layer
 
 A blockchain adds value in this picture where several organisations need to rely on the same record without trusting each other's systems and where the record must remain verifiable after the fact. **It does not establish that the information recorded is correct**, that a service was delivered as described or that a credential was issued to the right person: these remain dependent on issuers, providers and verification processes outside the chain.
 
-![Figure 1](../.gitbook/assets/figure-1.png)
-
 _Figure 1. Buyer problems in the agent economy_
 
 ## 2. Cardano's current position
@@ -78,7 +76,7 @@ The Foundation also sits in some of the forums where the rules are being set. It
 
 The position of Cardano differs by segment: **Cardano follows in the segments that already carry volume and is early in the segments where the rules are still being set.** The first table reads the position functionally: who leads, where Cardano stands and what it would take to close the distance.
 
-### Table 2a. Functional position by segment
+**Table 2a. Functional position by segment**
 
 | **Segment**                      | **Who leads today**                                | **Cardano**                                      | **Effort to close** | **What it would require**                                                                                |
 | -------------------------------- | -------------------------------------------------- | ------------------------------------------------ | ------------------- | -------------------------------------------------------------------------------------------------------- |
@@ -93,7 +91,7 @@ The position of Cardano differs by segment: **Cardano follows in the segments th
 
 The second table reads the same segments through measures. It shows the scale of the distance, which the functional table alone would hide. Where periods or counting rules differ, the ratio is an order of magnitude.
 
-### Table 2b. Measures by segment
+**Table 2b. Measures by segment**
 
 | **Measure**                                            | **Cardano**                                                                     | **Reference**                                      | **Ratio**                                      | **Date or period; source**                                                                                                                                             |
 | ------------------------------------------------------ | ------------------------------------------------------------------------------- | -------------------------------------------------- | ---------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -107,7 +105,7 @@ The second table reads the same segments through measures. It shows the scale of
 
 Other agent rails publish their activity on different periods and units. Table 2c gives the latest figure each source makes available, with its period; the figures are not comparable among themselves and serve only to show orders of magnitude.
 
-### Table 2c. Other agent rails, latest available period
+**Table 2c. Other agent rails, latest available period**
 
 | **Rail**             | **Chain**             | **Measure**                                                                   | **Value**                                                         | **Period; source**                                                                          |
 | -------------------- | --------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
@@ -123,8 +121,6 @@ The tables lead to two conclusions. **In micropayments Cardano arrives late, wit
 
 **When an enterprise would choose Cardano.** The choice does not rest on fees or volume: Base is cheaper; Base and Solana hold the stablecoin liquidity. The case is narrower and holds only where several organisations need a record that none of them controls. Cardano offers a neutral and durable public anchor for mandates, revocations and log roots, which a counterparty can check without being a customer of the same platform; a cost per record that is known before submission, at about US$0.04 per anchor or about US$1 a day for hourly anchoring; an identity stack already in place (Veridian's vLEI tooling on KERI, CIP-0170 and the Foundation's role in the expert discussions behind GLEIF's working paper); the only comparable on-chain attestation by an independent auditor identified in this research (Reeve, Grant Thornton Switzerland); and escrow with refunds native to the Masumi contracts. The advantage holds only between organisations. For the value to reach Cardano, mandates and log roots also have to be anchored on Cardano by default, since KERI can anchor elsewhere: this depends on the vendors and integrators that could make Cardano the default in their products (Section 5).
 
-![Figure 2](../.gitbook/assets/figure-2.png)
-
 _Figure 2. Cardano's position in the AI landscape_
 
 ## 3. AI use cases
@@ -133,7 +129,7 @@ Each case is examined against two tests: what it brings to Cardano in transactio
 
 The stress test prepared by the Cardano Foundation (25 November 2026) summarises both tests for the main candidates. It is reproduced here because it shows the tension of the vertical in one view.
 
-### Table 3. Value for buyers and for Cardano (CF stress test, 25 November 2026)
+**Table 3. Value for buyers and for Cardano (CF stress test, 25 November 2026)**
 
 | **Use case**                          | **Who pays; return for the company**                                                                                    | **Transactions on Cardano**                       | **Locked value**                  | **Evidence today**                                                       | **Verdict**                                                                    |
 | ------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------- | --------------------------------- | ------------------------------------------------------------------------ | ------------------------------------------------------------------------------ |
@@ -177,7 +173,7 @@ The stress test prepared by the Cardano Foundation (25 November 2026) summarises
 * **Cardano's role.** Escrow, refund and decision logging are native to the Masumi contracts, which also implement an x402 scheme on Cardano.
 * **State of the market.** Card networks are entering the same space from the side of distribution. On 22 November 2026 Visa Crypto Labs released an experimental version of Visa CLI: eligible US cardholders verify their agents through the Visa Agent Directory, set a spending limit for each and let them take paid tasks on Taskmarket, where accepted work is paid in OUSD or USDC on Tempo and Base. The service combines identity, a marketplace and settlement inside a network that already reaches its users; as for Sokosumi, sustained demand is not demonstrated yet.
 * **Two tests.** Contribution: the highest of the vertical, two to three transactions per job, with some locked value in escrow and stablecoin float. With 1,000 jobs a day the case would add about 3,000 transactions a day, about 12% of the baseline, with about US$300,000 held in escrow at an average of US$100 for three days (CF scenario, 25 November 2026). Necessity: competing marketplaces exist on other networks, including the [NEAR AI Agent Market](https://near.ai/blog), which also handles payments and disputes; Cardano has to show a lower cost of disputes or better evidence of delivery. A job paid on Base and recorded on Cardano adds one transaction and no locked value, so **the contribution depends on settlement and escrow both happening on Cardano.** Escrow on Cardano is easier to justify where the payment asset is already available on the network; USDCx and stablecoins issued through Brale provide potential settlement assets for such workflows.
-* **Evidence across the journey.** Capability and Access are in place: through NMKR's fiat on-ramp, a buyer on Sokosumi can pay without holding ADA. Activation is reported by NMKR off-chain (see Who pays) but cannot be verified on Cardano, so under the threshold of Section 5 it is not shown. **Adoption is not shown.** Masumi runs on three contracts: the live payment contract, a second payment contract whose transactions carry Masumi's own messages (SubmitResult, CollectCompleted, CollectRefund) and the agent registry. In epochs 663-668 they recorded 263, 60 and 1 transactions, 324 in total, against 1,850, 21 and 2 (1,873) in epochs 657-662. Agent payments and escrow therefore count 263 transactions on the live contract, or 323 with the second payment contract; 324 is the full footprint of Masumi. On the live contract the period shows 87 escrow locks and at most seven distinct stake keys. The Foundation counts a handful of active wallets over the same 30 days: **almost all transactions are signed by a handful of affiliated wallets.** Signers are not necessarily buyers (see Who pays below): the share of independent demand remains to be established.
+* **Evidence across the journey.** Capability and Access are in place: through NMKR's fiat on-ramp, a buyer on Sokosumi can pay without holding ADA. Activation is reported by NMKR off-chain (see Who pays) but cannot be verified on Cardano, so under the threshold of Section 5 it is not shown. **Adoption is not shown.** Masumi runs on three contracts: the live payment contract, a second payment contract whose transactions carry Masumi's own messages (SubmitResult, CollectCompleted, CollectRefund) and the agent registry. In epochs 663-668 they recorded 263, 60 and 1 transactions, 324 in total, against 1,850, 21 and 2 (1,873) in epochs 657-662. Agent payments and escrow therefore count 263 transactions on the live contract, or 323 with the second payment contract; 324 is the full footprint of Masumi. Update of 8 December 2026: at the end of November 2026, after the period covered here, Masumi moved its agent payments from mainnet to Hydra. From that point its activity can no longer be verified on mainnet, so later mainnet counts are not comparable with those reported in this paper. On the live contract the period shows 87 escrow locks and at most seven distinct stake keys. The Foundation counts a handful of active wallets over the same 30 days: **almost all transactions are signed by a handful of affiliated wallets.** Signers are not necessarily buyers (see Who pays below): the share of independent demand remains to be established.
 
 | **Period**     | **Full footprint, three contracts (CF)** | **Live payment contract (Koios)** | **Escrow locks** | **Distinct stake keys** |
 | -------------- | ---------------------------------------- | --------------------------------- | ---------------- | ----------------------- |
@@ -187,8 +183,6 @@ The stress test prepared by the Cardano Foundation (25 November 2026) summarises
 * **Who pays.** On-chain data shows who signs transactions, which may differ from who pays. NMKR, which built the payment services, integrates its fiat on-ramp and batched micropayments into Masumi, so buyers on Sokosumi can pay without holding ADA. Project-reported figures for January-October 2025 indicate 2,158 paying users, 4,461 jobs executed, about US$23,000 of verified mainnet volume and about US$4,000 of platform revenue at a 17.5% take rate. NMKR's own activity cannot be isolated on-chain: it has no single address, its coupon mints carry a CIP-20 message (297 transactions in epochs 663-668) and NFTs minted through it use each customer's policy. **The two sources describe a product with paying users and an on-chain footprint that is thin and mostly affiliated; a proposal in this case should report both, with the on-chain part tied to an epoch range.**
 * **Durability.** Independent buyers return for further jobs and the service covers its costs without incentives from the project.
 * **Pass mark (proposal).** Paid jobs from unaffiliated buyers in the US$5-500 range, settled and escrowed on Cardano, growing over three consecutive epoch ranges.
-
-![Figure 3](../.gitbook/assets/figure-3.png)
 
 _Figure 3. An agent purchase between two companies_
 
@@ -257,8 +251,6 @@ The three cases rely on a small set of shared capabilities. The matrix keeps sta
 
 The reading is consistent across cases: **capabilities exist; the missing part is a documented workflow used by an independent buyer.** The gap between components and workflow is the main target for ecosystem initiatives in this vertical.
 
-![Figure 4](../.gitbook/assets/figure-4.png)
-
 _Figure 4. Capability and ecosystem gap matrix_
 
 ## 5. From capability to adoption
@@ -285,8 +277,6 @@ The growth levers of From Capability to Adoption address different parts of the 
 * **Ecosystem Execution:** coordinating these levers around one complete workflow at a time.
 
 Different contributions require different evidence. An integration program shows a working deployment; market research may establish a barrier or reduce uncertainty about demand. Both inform the next decision, although only the first produces activity that can be measured on-chain.
-
-![Figure 5](../.gitbook/assets/figure-5.png)
 
 _Figure 5. AI: from capability to adoption_
 
@@ -328,7 +318,7 @@ The column on the 2030 target uses the objective of at least 27 million submitte
 
 The three deep cases contribute to Cardano in different ways. Table 6b sets them side by side; it summarises the hypotheses of this paper and is not a commercial assessment.
 
-### Table 6b. Value for buyers and value for Cardano
+**Table 6b. Value for buyers and value for Cardano**
 
 |                            | **Identity and authority**                       | **Audit trails**                                            | **Agent commerce with escrow**                |
 | -------------------------- | ------------------------------------------------ | ----------------------------------------------------------- | --------------------------------------------- |
