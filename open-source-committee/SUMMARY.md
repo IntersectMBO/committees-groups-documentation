@@ -50,6 +50,7 @@
       * [Cicerium](about/paid-open-source-model-posm/tooling-sustainability/signed-contracts/cicerium.md)
       * [Plutonomicon/CTL](about/paid-open-source-model-posm/tooling-sustainability/signed-contracts/plutonomicon-ctl.md)
       * [LambdaBuffers](about/paid-open-source-model-posm/tooling-sustainability/signed-contracts/lambdabuffers.md)
+      * [Cardano-node-emulator](about/paid-open-source-model-posm/tooling-sustainability/signed-contracts/cardano-node-emulator.md)
   * [🫢 Bug Bounty Program v2.0](about/paid-open-source-model-posm/bug-bounty-program/README.md)
     * [🫢 Bug Bounty Program v1.0](about/paid-open-source-model-posm/bug-bounty-program/bug-bounty-program.md)
     * [Tx Pipe Contract - GitHoney](about/paid-open-source-model-posm/bug-bounty-program/tx-pipe-contract-githoney.md)
